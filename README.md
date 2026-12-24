@@ -132,6 +132,33 @@
 - Worked on image classification and predictive modeling exercises.
 - **Tools:** Python, Pandas, scikit-learn, TensorFlow, PyTorch.
 
+
+
+<h3>🤖 Physical AI in Autonomous Scientific Research | Academic Seminar: Who does the science in the age of agents?</h3>
+
+- Participated at a research-focused seminar at **Saarland University** exploring how Physical AI enables autonomous scientific experimentation and discovery.
+
+- Critically analyzed two pioneering scientific papers:
+  - **Mobile Robotic Chemist:** An autonomous laboratory system combining robotics, Gaussian Process models, and Bayesian Optimization to optimize photocatalytic hydrogen production.
+  - **A-Lab:** An AI-driven autonomous laboratory integrating machine learning, robotics, and active learning for inorganic materials synthesis.
+
+- Examined the **Decision–Action–Measurement–Update** cycle to evaluate how AI systems plan experiments, learn from experimental outcomes, and adapt their next decisions.
+
+- Compared **AI-driven decision-making and researcher-defined experimental boundaries**, assessing scientific autonomy, practical usefulness, and methodological limitations.
+
+- Proposed a conceptual improvement to an autonomous research workflow, including experimental validation strategies and potential failure scenarios.
+
+- Successfully presented and defended the scientific analysis during an interactive academic discussion, responding to audience questions and demonstrating a strong understanding of the underlying computational methods.
+
+**Key Concepts:** Physical AI, Autonomous Laboratories,
+Bayesian Optimization, Gaussian Processes,
+Active Learning, Human–AI Collaboration,
+Scientific Automation, Experimental Design.
+
+**Skills Demonstrated:** Scientific Literature Review,
+Critical Research Analysis, Technical Presentation,
+Scientific Communication, Research Proposal Development.
+
 ---
 
 <h2>💼 Professional Experience</h2>
