@@ -1,32 +1,205 @@
+
 <h1 align="center">Hi 👋, I'm Tasmiha Amin Oishy</h1>
-<h3 align="center">A passionate data science enthusiast from Bangladesh</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tasmiha01&label=Profile%20views&color=0e75b6&style=flat" alt="tasmiha01" /> </p>
+<h3 align="center">
+  Bioinformatics MSc Student | Computational Biology | Biomedical Data Science
+</h3>
 
-<p align="left"> <a href="https://twitter.com/oishy06" target="blank"><img src="https://img.shields.io/twitter/follow/oishy06?logo=twitter&style=for-the-badge" alt="oishy06" /></a> </p>
-
-- 🌱 I’m currently learning **Deep Learning, Neural Network, Machine learning, Data science related topics in python**
-
-- 💬 Ask me about **Data Science, Machine Learning**
-
-- 📫 How to reach me **tasmihaoishy06@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/oishy06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="oishy06" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/tasmiha-amin-82a24616b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tasmiha-amin-82a24616b" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/16603328" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="16603328" height="30" width="40" /></a>
-<a href="https://kaggle.com/tasmihaaminoishy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tasmihaaminoishy" height="30" width="40" /></a>
-<a href="https://fb.com/oishy01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="oishy01" height="30" width="40" /></a>
-<a href="https://instagram.com/oi._.shy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oi._.shy" height="30" width="40" /></a>
+<p align="center">
+  🧬 Exploring Biology Through Data, Algorithms & Artificial Intelligence
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.perl.org/" target="_blank"> <img src="https://api.iconify.design/logos-perl.svg" alt="perl" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tasmiha01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tasmiha01&show_icons=true&locale=en&layout=compact" alt="tasmiha01" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tasmiha01&show_icons=true&locale=en" alt="tasmiha01" /></p>
+<h2>👩‍🔬 About Me</h2>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tasmiha01&" alt="tasmiha01" /></p>
+- 🎓 Pursuing my **M.Sc. in Bioinformatics at Saarland University, Germany**.
 
+- 🧬 Background in **Bioinformatics, Computer Science, and Data Science**.
+
+- 🔬 Hands-on experience in **Single-Cell RNA Sequencing, Microbiome Data Analysis, and Computational Biology**.
+
+- 🤖 Interested in applying **Machine Learning, Deep Learning, and Artificial Intelligence to Biomedical Research**.
+
+- 💊 Research interests include **Personalized Medicine, Computational Drug Discovery, Cancer Biology, and Antimicrobial Resistance**.
+
+- 📊 Experienced in **Data Analysis, Statistical Modeling, and Research Project Management**.
+
+- 🏥 Previously worked as a **Research & Project Associate at BRAC James P Grant School of Public Health** and completed an **R&D internship at BEXIMCO Pharmaceuticals**.
+
+- 📍 Based in **Saarbrücken, Germany**.
+
+- 📫 Reach me at **tasmihaoishy06@gmail.com**.
+
+---
+
+<h2>🔬 Research Interests</h2>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Single--Cell_Bioinformatics-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Computational_Biology-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Biomedical_AI-6A0DAD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Drug_Discovery-BC5090?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Precision_Medicine-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microbiome_Analysis-4CAF50?style=for-the-badge" />
+</p>
+
+---
+
+<h2>🛠️ Languages and Tools</h2>
+
+<h3>💻 Programming & Data Science</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,r,cpp,mysql,bash,git,github,linux" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/STATA-1A5F91?style=flat-square" />
+</p>
+
+<h3>🤖 Machine Learning & Deep Learning</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
+
+<p>
+  Supervised Learning | Classification | Clustering | 
+  Feature Engineering | Neural Networks | Model Evaluation
+</p>
+
+<h3>🧬 Bioinformatics & Computational Biology</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Seurat-377EB8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SingleR-6A3D9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/QIIME_2-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FastQC-388E3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MultiQC-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MEGAHIT-795548?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/metaSPAdes-5C6BC0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/QUAST-607D8B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MetaBAT2-00897B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cytoscape-F57C00?style=for-the-badge" />
+</p>
+
+<h3>📊 Data Visualization & Development</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,github,linux" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
+</p>
+
+---
+
+<h2>🧪 Selected Academic & Research Projects</h2>
+
+<h3>🧬 Single-Cell RNA-seq Analysis</h3>
+
+- Analyzed single-cell transcriptomic data from COVID-19 peripheral blood mononuclear cells (PBMCs).
+- Applied quality control, normalization, dimensionality reduction, and clustering.
+- Performed cell-type annotation using SingleR and established marker genes.
+- Explored differential gene expression and biological pathway enrichment.
+- **Tools:** R, Seurat, SingleR, PCA, UMAP, Louvain/Leiden clustering.
+
+<h3>🦠 Microbiome & Metagenomic Data Analysis</h3>
+
+- Analyzed microbial sequencing data associated with coffee fermentation.
+- Applied sequencing quality assessment and preprocessing.
+- Performed metagenomic assembly, binning, and assembly-quality evaluation.
+- Investigated microbial community composition and metagenome-assembled genomes.
+- **Tools:** QIIME 2, FastQC, MultiQC, metaSPAdes, MEGAHIT, QUAST, MetaBAT2, MaxBin2.
+
+<h3>🤖 Machine Learning & Deep Learning</h3>
+
+- Explored machine learning algorithms for classification, preprocessing, and feature selection.
+- Implemented foundational feedforward and convolutional neural network workflows.
+- Worked on image classification and predictive modeling exercises.
+- **Tools:** Python, Pandas, scikit-learn, TensorFlow, PyTorch.
+
+---
+
+<h2>💼 Professional Experience</h2>
+
+**Research & Project Associate | BRAC James P Grant School of Public Health**
+
+- Supported public health research and data-driven project implementation.
+- Worked with research data, monitoring indicators, and statistical analysis.
+- Coordinated research activities, reporting, and stakeholder communication.
+
+**Research & Development Intern | BEXIMCO Pharmaceuticals**
+
+- Gained exposure to pharmaceutical research and development processes.
+- Developed an understanding of scientific workflows in the pharmaceutical industry.
+
+---
+
+<h2>📂 Featured GitHub Projects</h2>
+
+<p align="left">
+  <a href="https://github.com/tasmiha01/ML--tasks">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tasmiha01&repo=ML--tasks&theme=transparent" />
+  </a>
+  <a href="https://github.com/tasmiha01/FFNN_CNN_Basics">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tasmiha01&repo=FFNN_CNN_Basics&theme=transparent" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/tasmiha01/Project--Image_Classification_CNN">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tasmiha01&repo=Project--Image_Classification_CNN&theme=transparent" />
+  </a>
+</p>
+
+---
+
+<h2>📈 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tasmiha01&show_icons=true&theme=transparent" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tasmiha01&layout=compact&theme=transparent" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tasmiha01&theme=transparent" />
+</p>
+
+---
+
+<h2>🌐 Connect With Me</h2>
+
+<p align="left">
+  <a href="https://linkedin.com/in/tasmiha-amin-82a24616b">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tasmihaoishy06@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://kaggle.com/tasmihaaminoishy">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Bridging biology, data science, and artificial intelligence to advance biomedical research.</i>
+</p>
