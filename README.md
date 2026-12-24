@@ -1,32 +1,51 @@
-<h1 align="center">Hi 👋, I'm Tasmiha Amin Oishy</h1>
-<h3 align="center">A passionate data science enthusiast from Bangladesh</h3>
+# Hi, I'm Tasmiha Amin Oishy 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tasmiha01&label=Profile%20views&color=0e75b6&style=flat" alt="tasmiha01" /> </p>
+**M.Sc. Bioinformatics | Saarland University, Germany**  
+**Computational Biology · Biomedical Data Science · Machine Learning for Healthcare**
 
-<p align="left"> <a href="https://twitter.com/oishy06" target="blank"><img src="https://img.shields.io/twitter/follow/oishy06?logo=twitter&style=for-the-badge" alt="oishy06" /></a> </p>
+[LinkedIn](https://linkedin.com/in/tasmiha-amin-82a24616b) · [GitHub Projects](https://github.com/tasmiha01?tab=repositories) · [Email](mailto:tasmihaoishy06@gmail.com)
 
-- 🌱 I’m currently learning **Deep Learning, Neural Network, Machine learning, Data science related topics in python**
+## About me
 
-- 💬 Ask me about **Data Science, Machine Learning**
+I'm a Bioinformatics master's student at **Saarland University**, applying computation, statistics, and machine learning to questions in biology and health. My academic work includes single-cell transcriptomics, microbiome analysis, and biological data processing. I also bring experience in public health research and pharmaceutical R&D.
 
-- 📫 How to reach me **tasmihaoishy06@gmail.com**
+I'm interested in **precision medicine, infectious disease, computational drug discovery, and responsible AI for biomedical research**.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/oishy06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="oishy06" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/tasmiha-amin-82a24616b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tasmiha-amin-82a24616b" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/16603328" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="16603328" height="30" width="40" /></a>
-<a href="https://kaggle.com/tasmihaaminoishy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tasmihaaminoishy" height="30" width="40" /></a>
-<a href="https://fb.com/oishy01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="oishy01" height="30" width="40" /></a>
-<a href="https://instagram.com/oi._.shy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oi._.shy" height="30" width="40" /></a>
-</p>
+## Technical toolkit
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.perl.org/" target="_blank"> <img src="https://api.iconify.design/logos-perl.svg" alt="perl" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| Area | Tools and methods |
+| --- | --- |
+| Programming & analysis | Python, R, SQL, C++, Bash, Pandas, scikit-learn |
+| Single-cell bioinformatics | Seurat, SingleR, cell-type annotation, differential expression, PCA, UMAP |
+| Microbiome & metagenomics | QIIME 2, FastQC, MultiQC, metaSPAdes, MEGAHIT, QUAST, MetaBAT2, MaxBin2 |
+| Scientific computing | Linux, Git, Jupyter, data visualization, statistical analysis |
+| Additional tools | STATA, Cytoscape, Streamlit |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tasmiha01&show_icons=true&locale=en&layout=compact" alt="tasmiha01" /></p>
+## Selected academic work
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tasmiha01&show_icons=true&locale=en" alt="tasmiha01" /></p>
+- **Single-cell RNA-seq:** quality control, clustering, cell-type annotation, and differential expression analysis.
+- **Microbiome data analysis:** read preprocessing, metagenomic assembly, binning, and evaluation of metagenome-assembled genomes.
+- **Biological data processing:** computational algorithms and statistical approaches for complex biological datasets.
+- **Machine learning:** classification, feature selection, preprocessing, and neural network fundamentals.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tasmiha01&" alt="tasmiha01" /></p>
+*These summarize hands-on coursework. Reproducible project repositories and reports can be linked here as they become available.*
 
+## Featured repositories
+
+- [Machine Learning Tasks](https://github.com/tasmiha01/ML--tasks) — preprocessing, feature selection, and ML exercises.
+- [FFNN & CNN Basics](https://github.com/tasmiha01/FFNN_CNN_Basics) — neural network foundations.
+- [CNN Image Classification](https://github.com/tasmiha01/Project--Image_Classification_CNN) — image-classification project.
+- [Basic Python](https://github.com/tasmiha01/Basic-Python) — Python exercises.
+
+## Professional experience
+
+- **Research & Project Associate — BRAC James P Grant School of Public Health:** research coordination, data analysis, monitoring, and stakeholder collaboration.
+- **R&D Intern — BEXIMCO Pharmaceuticals:** experience in a pharmaceutical research and development environment.
+
+## Research interests
+
+Computational drug discovery · Personalized medicine · Single-cell omics · Microbiome analysis · Digital health
+
+---
+
+*Using computational methods to turn biological data into meaningful insights.*
